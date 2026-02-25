@@ -1,6 +1,6 @@
 cask "awesome-md" do
   version "1.0.0"
-  sha256 "3d729224ab9a9980001345312c42eaa81d12227baa696cba593fd056f23221c1"
+  sha256 "ad4edf3f00713ecf3fe8758c67049839c0691cf641afcfafbd3180730d17f8f1"
 
   url "https://github.com/Latentti/awesome-md/releases/download/v#{version}/awesome-md-#{version}-universal.dmg"
   name "awesome-md"
